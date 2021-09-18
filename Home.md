@@ -1,6 +1,6 @@
 # EVM API
 
-For more information on Ethereum JSON-RPC check out the [Ethereum Wiki](https://eth.wiki/json-rpc/API).
+For more information on EVM/Ethereum JSON-RPC check out the [Ethereum Wiki](https://eth.wiki/json-rpc/API).
 
 ## 📦 Retrieving Blocks
 Calls related to retrieving blocks and block information. 
