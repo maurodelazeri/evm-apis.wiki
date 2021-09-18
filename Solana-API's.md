@@ -1,4 +1,4 @@
-# EVM API
+# Solana API
 
 For more information on Solana JSON-RPC check out the [Solana Docs](https://docs.solana.com/developing/clients/jsonrpc-api).
 
