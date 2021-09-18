@@ -1,4 +1,4 @@
-# Ethereum API
+# EVM API
 
 For more information on Ethereum JSON-RPC check out the [Ethereum Wiki](https://eth.wiki/json-rpc/API).
 
