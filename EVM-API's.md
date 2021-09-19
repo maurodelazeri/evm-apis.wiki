@@ -126,6 +126,8 @@ The txpool API gives you access to several non-standard RPC methods to inspect t
 
 ```
 txpool_content
+txpool_inspect
+txpool_status
 ```
 
 ## ⚙️ Tracing / Debug
