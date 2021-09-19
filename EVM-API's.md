@@ -119,3 +119,19 @@ It works by subscribing to particular events where the node will return a subscr
 eth_subscribe
 eth_unsubscribe
 ```
+
+## 🏊 Txpool
+
+The txpool API gives you access to several non-standard RPC methods to inspect the contents of the transaction pool containing all the currently pending transactions as well as the ones queued for future processing.
+
+```
+txpool_content
+```
+
+## ⚙️ Tracing / Debug
+
+The debug API gives you access to several non-standard RPC methods, which will allow you to inspect, debug and set certain debugging flags during runtime.
+
+```
+WIP
+```
